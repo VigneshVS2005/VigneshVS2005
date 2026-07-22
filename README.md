@@ -153,21 +153,18 @@
 
 ---
 
-### 📊 Vital Statistics & Commits
+### 📊 Vital Statistics
 
 <p align="center">
   <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Daily Coding Quote" />
 </p>
 
 <p align="center">
-  <a href="https://github.com/ryo-ma/github-profile-trophy">
-    <img src="https://github-profile-trophy.vercel.app/?username=VigneshVS2005&theme=tokyonight&margin-w=15&margin-h=15" alt="Vignesh's Trophies" />
-  </a>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=VigneshVS2005&theme=tokyonight" alt="Profile Details" />
 </p>
 
 <p align="center">
-  <img height="190em" src="https://github-readme-stats.vercel.app/api?username=VigneshVS2005&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true" alt="Vignesh's Stats" />
-  <img height="190em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=VigneshVS2005&layout=compact&theme=tokyonight&hide=html,css" alt="Top Languages" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=VigneshVS2005&theme=tokyonight" alt="Stats Details" />
 </p>
 
 <p align="center">
@@ -175,11 +172,13 @@
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=VigneshVS2005&theme=tokyonight" alt="Vignesh's Activity Graph" width="100%" />
+  ⚡ Building secure, high-speed neural architectures & agentic platforms.
 </p>
 
 <p align="center">
-  ⚡ Building secure, high-speed neural architectures & agentic platforms.
+  <a href="./CODE_OF_CONDUCT.md">Code of Conduct</a> ·
+  <a href="./CONTRIBUTING.md">Collaboration</a> ·
+  <a href="./SECURITY.md">Security</a>
 </p>
 
 <p align="center">
