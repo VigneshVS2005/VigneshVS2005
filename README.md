@@ -7,7 +7,7 @@
 <h3 align="center">
   <samp>
     &gt; Hey There! I am 
-    <b><a href="https://www.linkedin.com/in/vignesh-vijayamangalam-saminathan/">Vignesh Saminathan</a></b>
+    <b><a href="https://www.linkedin.com/in/vignesh-vijayamangalam-saminathan/">Vignesh Vijayamangalam Saminathan</a></b>
   </samp>
 </h3>
 
