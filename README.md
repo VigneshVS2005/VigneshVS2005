@@ -1,6 +1,6 @@
 <p align="center">
-  <a href="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=250&section=header&text=Vignesh%20Saminathan&fontSize=55&animation=twinkling">
-    <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=250&section=header&text=Vignesh%20Saminathan&fontSize=55&animation=twinkling" alt="Vignesh Saminathan Header" />
+  <a href="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=250&section=header&text=Vignesh%20Vijayamangalam%20Saminathan&fontSize=42&animation=twinkling">
+    <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=250&section=header&text=Vignesh%20Vijayamangalam%20Saminathan&fontSize=42&animation=twinkling" alt="Vignesh Vijayamangalam Saminathan Header" />
   </a>
 </p>
 
@@ -33,30 +33,56 @@
 
 ### 💻 System Info & Core Profile
 
-<table>
+<table align="center" width="100%">
   <tr>
-    <td width="55%" valign="top">
-      <h4>🎓 Education & Focus</h4>
-      <ul>
-        <li><strong>Institution:</strong> Amrita Vishwa Vidyapeetham</li>
-        <li><strong>Degree:</strong> B.Tech in Artificial Intelligence & Data Science</li>
-        <li><strong>CGPA:</strong> 8.72 / 10.0</li>
-        <li><strong>Research Interests:</strong> Graph Neural Networks (GNNs), Intrusion Prevention Systems (IPS), Large Language Model (LLM) Orchestration, and SOAR automation.</li>
-      </ul>
+    <td align="center" width="30%" valign="middle">
+      <img src="https://avatars.githubusercontent.com/u/189021084?v=4" width="180px" style="border-radius: 50%; border: 3px solid #36BCF7; box-shadow: 0 0 15px rgba(54, 188, 247, 0.4);" alt="Vignesh's Avatar" />
+      <br/><br/>
+      <img src="https://komarev.com/ghpvc/?username=VigneshVS2005&label=PROFILE%20VIEWS&color=36BCF7&style=flat-square" alt="Views Counter" />
     </td>
-    <td width="45%" valign="top">
-      <h4>📬 Connect with Agent</h4>
-      <ul>
-        <li>💼 <strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/vignesh-vijayamangalam-saminathan/">Vignesh Saminathan</a></li>
-        <li>📧 <strong>Email:</strong> <a href="mailto:vsvignesh6385@gmail.com">vsvignesh6385@gmail.com</a></li>
-        <li>📞 <strong>Phone:</strong> <a href="tel:+916385216159">+91 63852 16159</a></li>
-        <li>📊 <strong>System Accesses:</strong> <br/>
-          <img src="https://komarev.com/ghpvc/?username=VigneshVS2005&label=PROFILE%20VIEWS&color=36BCF7&style=flat-square" alt="Views Counter" />
-        </li>
-      </ul>
+    <td width="70%" valign="top">
+      <pre lang="yaml">
+🎓 EDUCATION:
+  Institution : Amrita Vishwa Vidyapeetham
+  Degree      : B.Tech in Artificial Intelligence & Data Science
+  CGPA        : 8.72 / 10.0
+  Focus       : Graph Neural Networks (GNNs), Threat Detection
+
+📬 CONNECTIVITY:
+  LinkedIn    : <a href="https://www.linkedin.com/in/vignesh-vijayamangalam-saminathan/">vignesh-vijayamangalam-saminathan</a>
+  Email       : <a href="mailto:vsvignesh6385@gmail.com">vsvignesh6385@gmail.com</a>
+  Phone       : +91 63852 16159
+  Status      : Actively seeking research & AI opportunities
+      </pre>
     </td>
   </tr>
 </table>
+
+<p align="center">
+  <a href="https://github.com/VigneshVS2005">
+    <img src="https://raw.githubusercontent.com/HiradEmami/readme-ux-kit/master/assets/dividers/animated/bars/divider_circuit_pulse_bar.svg" alt="divider" />
+  </a>
+</p>
+
+---
+
+### 📊 Vital Statistics
+
+<p align="center">
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Daily Coding Quote" />
+</p>
+
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=VigneshVS2005&theme=tokyonight" alt="Profile Details" />
+</p>
+
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=VigneshVS2005&theme=tokyonight" alt="Stats Details" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=VigneshVS2005&theme=tokyonight" alt="GitHub Streak" />
+</p>
 
 <p align="center">
   <a href="https://github.com/VigneshVS2005">
@@ -149,26 +175,6 @@
   <a href="https://github.com/VigneshVS2005">
     <img src="https://raw.githubusercontent.com/HiradEmami/readme-ux-kit/master/assets/dividers/animated/unique_effects/divider_cyber_cycle_mirrored.svg" alt="divider" />
   </a>
-</p>
-
----
-
-### 📊 Vital Statistics
-
-<p align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Daily Coding Quote" />
-</p>
-
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=VigneshVS2005&theme=tokyonight" alt="Profile Details" />
-</p>
-
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=VigneshVS2005&theme=tokyonight" alt="Stats Details" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=VigneshVS2005&theme=tokyonight" alt="GitHub Streak" />
 </p>
 
 <p align="center">
