@@ -1,7 +1,7 @@
 # Hey there! I'm Vignesh Saminathan 👋
 
 <p align="center">
-  <a href="https://in.linkedin.com/in/vignesh-saminathan-329786215" target="_blank">
+  <a href="https://www.linkedin.com/in/vignesh-vijayamangalam-saminathan/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   <a href="mailto:vsvignesh6385@gmail.com">
@@ -10,6 +10,7 @@
   <a href="tel:+916385216159">
     <img src="https://img.shields.io/badge/Phone-008080?style=for-the-badge&logo=whatsapp&logoColor=white" alt="Phone" />
   </a>
+  <img src="https://komarev.github.io/github-profile-visitor-counter/?username=VigneshVS2005&label=VIEWS&color=7F5AF0&style=for-the-badge&logo=github" alt="Visitors" />
 </p>
 
 <p align="center">
@@ -20,9 +21,23 @@
   B.Tech student in Artificial Intelligence & Data Science at <strong>Amrita Vishwa Vidyapeetham</strong>. Passionate about deep learning, graph neural networks, and developing secure, agentic AI frameworks that bridge threat intelligence and automation.
 </p>
 
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&duration=3500&pause=1000&color=7F5AF0&center=true&vCenter=true&width=600&height=35&lines=First%2C+solve+the+problem.+Then%2C+write+the+code.;Talk+is+cheap.+Show+me+the+code.;Simplicity+is+the+ultimate+sophistication.;One+man’s+constant+is+another+man’s+variable.;Security+is+not+a+product%2C+but+a+process." alt="Typing SVG" />
+</p>
+
+<p align="center">
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Daily Coding Quote" />
+</p>
+
 ---
 
 ### 📊 GitHub Stats & Performance
+
+<p align="center">
+  <a href="https://github.com/ryo-ma/github-profile-trophy">
+    <img src="https://github-profile-trophy.vercel.app/?username=VigneshVS2005&theme=tokyonight&margin-w=15&margin-h=15" alt="Vignesh's Trophies" />
+  </a>
+</p>
 
 <p align="center">
   <img height="180em" src="https://github-readme-stats.vercel.app/api?username=VigneshVS2005&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true" alt="Vignesh's GitHub Stats" />
@@ -31,6 +46,10 @@
 
 <p align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=VigneshVS2005&theme=tokyonight" alt="GitHub Streak" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=VigneshVS2005&theme=tokyonight" alt="Vignesh's Activity Graph" width="100%" />
 </p>
 
 ---
@@ -131,7 +150,7 @@ vignesh@portfolio:~$ cat contact_info.json
   "location": "Coimbatore, TN, India",
   "email": "vsvignesh6385@gmail.com",
   "phone": "+91 63852 16159",
-  "linkedin": "vignesh-saminathan-329786215",
+  "linkedin": "vignesh-vijayamangalam-saminathan",
   "status": "Actively seeking research & AI opportunities"
 }
 ```
