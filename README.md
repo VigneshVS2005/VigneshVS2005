@@ -13,7 +13,7 @@
 
 <p align="center">
   <samp>
-    「 AI Engineer & Cybersecurity Researcher building intelligent, secure deep learning architectures 」
+    an  AI Engineer building intelligent, secure deep learning architectures 
   </samp>
 </p>
 
